@@ -1,0 +1,24 @@
+{
+    "3b3e16d2-2e9d-485f-b9b3-43634267ada2": [
+        {
+            "date": "2026-04-23 17:30:00",
+            "workout": "Weight Training \ud83c\udfcb\ufe0f",
+            "calories": 300,
+            "notes": "Duration: 30 mins | Intensity: Medium | Muscles: Shoulders | Sets x Reps: 5x10 | Energy before: Neutral | Feeling after: Good | Felt Strong"
+        },
+        {
+            "date": "2026-04-25 14:05:00",
+            "workout": "Running \ud83c\udfc3",
+            "calories": 400,
+            "notes": "Duration: 30 mins | Intensity: High | Muscles: Calves | Distance: 4.0 km | Energy before: Good | Feeling after: Good | \ud83c\udfc6 PR Day! | Felt More Staminated"
+        }
+    ],
+    "1b6940bc-03ca-4339-83d5-132324dc7dd1": [
+        {
+            "date": "2026-04-20 19:00:00",
+            "workout": "bench press",
+            "calories": 400,
+            "notes": "Duration: 45 mins | Intensity: Medium | Muscles: Back | Sets x Reps: 4x10 | Energy before: Good | Feeling after: Good | \ud83c\udfc6 PR Day! | Increased by Bench press 5kg"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+streamlit
+requests
+python-dotenv
+
+# RAG
+chromadb
+sentence-transformers
+pypdf
+pytesseract
+pdf2image
+pillow
+pytorch
+torchvision
+
+
+# Optional performance
+numpy
